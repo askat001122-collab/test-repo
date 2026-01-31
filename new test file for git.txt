@@ -1,1 +1,3 @@
 Hello World! This is text for git.
+
+We are making new changes to see differences in lines.
